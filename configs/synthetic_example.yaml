@@ -1,0 +1,16 @@
+data_folder: data/synthetic_example
+output_folder: experiments/synthetic_example
+epochs: 100
+lr: 5.0e-4
+weight_decay: 1.0e-6
+batch_size: 64
+steps_per_epoch: 1000
+val_steps: 200
+use_rho_gt: true
+embedding_dim: 32
+hidden_dim: 128
+grad_clip: 1.0
+model_type: energy
+use_beta: true
+seed: 42
+no_progress: false

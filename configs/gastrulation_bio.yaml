@@ -1,0 +1,16 @@
+data_folder: data/gastrulation/bio
+output_folder: experiments/gastrulation_bio
+epochs: 30
+lr: 0.01
+weight_decay: 0.0
+batch_size: 64
+steps_per_epoch: 1000
+val_steps: 200
+use_rho_gt: true
+embedding_dim: 64
+hidden_dim: 256
+grad_clip: 10.0
+model_type: direct_vt
+use_beta: false
+seed: 0
+no_progress: false

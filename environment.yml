@@ -1,0 +1,20 @@
+name: discgf
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+    - --extra-index-url https://download.pytorch.org/whl/cu121
+    - torch>=2.1.0,<2.8.0
+    - torchdiffeq>=0.2.3
+    - scipy>=1.11.0
+    - numpy>=1.24.0
+    - networkx>=3.2
+    - matplotlib>=3.7
+    - tqdm>=4.65
+    - pyyaml>=6.0
+    - pandas>=2.0
+    - scanpy>=1.9
+    - anndata>=0.10
