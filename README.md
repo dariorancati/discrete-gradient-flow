@@ -180,7 +180,7 @@ python gastrulation/eval.py \
     --n_particles 50000
 ```
 
-Results (TV, L₂, Hellinger vs. linear interpolation and cubic spline baselines) are written to `eval_results.json` in the checkpoint directory.
+Results are written to `eval_results.json` in the checkpoint directory.
 
 ### Gastrulation baselines and matexp direct baseline
 
